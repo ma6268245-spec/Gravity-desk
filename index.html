@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width,initial-scale=1,viewport-fit=cover"
+    />
+    <meta name="theme-color" content="#071525" />
+    <title>Gravity Desk · Physics playground</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <div class="application">
+      <canvas
+        id="scene"
+        tabindex="0"
+        aria-label="Interactive physics scene"
+      ></canvas>
+      <header>
+        <a class="brand" href="#room" aria-label="Gravity Desk home"
+          ><span class="mark" aria-hidden="true"></span>Gravity Desk</a
+        >
+        <nav aria-label="Experiment">
+          <a href="#room"><span aria-hidden="true">◇</span> Gravity Room</a>
+          <a href="#solar"><span aria-hidden="true">◎</span> Solar System</a>
+        </nav>
+        <button id="help"><span aria-hidden="true">?</span> Field guide</button>
+      </header>
+      <main>
+        <section class="instrument" aria-label="Experiment viewport">
+          <div class="heading">
+            <div class="heading-copy">
+              <div class="instrument-head">
+                <span id="live" data-paused="false">● LIVE</span
+                ><strong id="sceneTitle">Collision chamber</strong>
+              </div>
+              <h1 id="title">Gravity Room</h1>
+              <p id="intro">
+                Throw a body. Turn gravity. Watch the room respond.
+              </p>
+            </div>
+            <div class="tools">
+              <button id="pause">Pause</button
+              ><button id="reset">↺ &nbsp;Reset</button>
+              <button class="jump" id="toControls" aria-controls="panel">
+                Controls
+              </button>
+            </div>
+          </div>
+          <div class="viewport" aria-hidden="true"></div>
+          <footer class="instrument-footer">
+            <div class="foot">
+              <span id="viewTag">PLAN VIEW</span><span id="units"></span>
+            </div>
+            <div class="readouts" id="meters"></div>
+            <p id="hint" role="status"></p>
+          </footer>
+        </section>
+        <div class="control-column">
+          <aside id="panel" aria-label="Experiment controls"></aside>
+          <button class="jump" id="toScene">Back to scene</button>
+        </div>
+      </main>
+    </div>
+    <dialog id="guide">
+      <h2>Field guide</h2>
+      <div id="guideText"></div>
+      <button id="closeGuide">Close guide</button>
+    </dialog>
+    <script type="module" src="./main.ts"></script>
+  </body>
+</html>

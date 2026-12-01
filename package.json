@@ -1,0 +1,16 @@
+{
+  "dependencies": {
+    "planck": "^1.5.1",
+    "typescript": "^7.0.2",
+    "vite": "^8.4.0"
+  },
+  "name": "gravity-desk",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "build": "tsc && vite build",
+    "dev": "vite",
+    "preview": "vite preview",
+    "test": "node --experimental-strip-types --test tests/*.test.ts"
+  }
+}
